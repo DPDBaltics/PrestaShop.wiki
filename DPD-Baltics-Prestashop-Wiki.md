@@ -1,4 +1,4 @@
-## DPD FAQ
+## Frequently asked questions
 
 
 DPD module is not compatible with one page checkout modules due to different classes, styles and the main selectors for the module will disappear which will result in one of these issues:
