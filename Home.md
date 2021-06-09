@@ -1,7 +1,7 @@
 ## DPD FAQ
 
 
-1. DPD module is not compatible with one page checkout modules due to different classes, styles and the main selectors for the module will disappear which will result in one of these issues:
+DPD module is not compatible with one page checkout modules due to different classes, styles and the main selectors for the module will disappear which will result in one of these issues:
 
 The front of the shop might be broken
 If an order is paid with the checkout module, it might not print the label
